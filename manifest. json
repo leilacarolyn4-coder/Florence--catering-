@@ -1,0 +1,11 @@
+{
+  "name": "Florence Catering",
+  "short_name": "Florence",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fff8f0",
+  "theme_color": "#0b4d3a",
+  "icons": [
+    {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
