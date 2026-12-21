@@ -1,11 +1,24 @@
-{
-  "name": "Florence Catering",
-  "short_name": "Florence",
-  "start_url": ".",
-  "display": "standalone",
-  "background_color": "#fff8f0",
-  "theme_color": "#0b4d3a",
-  "icons": [
-    {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
-  ]
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Florence Catering</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #fff8f0; margin: 0; padding: 20px; }
+    .logo { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 3px solid #0b4d3a; }
+    h1 { color: #0b4d3a; }
+    p { color: #333; }
+    .btn { display: block; background: #0b4d3a; color: white; padding: 15px; margin: 10px auto; max-width: 300px; border-radius: 10px; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <img src="IMG-20261221-WA0003.jpg" alt="Florence Catering Logo" class="logo">
+  <h1>Florence Catering</h1>
+  <p>Delicious food, made with love for every occasion.</p>
+  <a class="btn" href="#">View Menu</a>
+  <a class="btn" href="#">Order Now</a>
+  <a class="btn" href="#">Contact Us</a>
+</body>
+</html>
